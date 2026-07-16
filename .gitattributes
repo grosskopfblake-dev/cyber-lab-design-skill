@@ -1,0 +1,8 @@
+# Normalize text files to LF in the repo
+* text=auto eol=lf
+
+# Shell scripts must stay LF or the shebang breaks on Linux/WSL
+*.sh text eol=lf
+
+# PowerShell is fine as CRLF on Windows
+*.ps1 text eol=crlf
